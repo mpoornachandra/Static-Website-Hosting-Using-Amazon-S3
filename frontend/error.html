@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="404 Page Not Found — Custom error document for Amazon S3 Static Website Hosting and Flask." />
+  <title>404 Page Not Found | CloudStatic S3</title>
+  <link rel="icon" type="image/svg+xml" href="images/cloud-badge.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/cloud-badge.svg" alt="CloudStatic S3 Logo" class="brand-logo" />
+        <span>CloudStatic</span>
+        <span class="brand-tag">AWS S3</span>
+      </a>
+
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        &#9776;
+      </button>
+
+      <nav aria-label="Main Navigation">
+        <ul id="navMenu" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="error-wrapper animate-fade-up">
+      <img
+        src="images/error-404.svg"
+        alt="404 Page Not Found Illustration"
+        class="error-illustration"
+      />
+      <span class="section-kicker">HTTP 404 &bull; Error Document</span>
+      <h1>Oops! That Page Cannot Be Found</h1>
+      <p>
+        The requested URL or S3 object key does not exist on this server. If you are testing Amazon S3 Static Website Hosting, seeing this page confirms that <code>error.html</code> is properly configured as your S3 Error Document.
+      </p>
+      <div class="hero-actions" style="justify-content: center; margin-bottom: 0;">
+        <a href="index.html" class="btn btn-primary">Return to Home</a>
+        <a href="contact.html" class="btn btn-outline">Report Broken Link</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">CloudStatic S3</a>
+          <p class="footer-desc">
+            College Project: Static Website Hosting Using Amazon S3. Built with HTML5, CSS3, JavaScript, and Python Flask.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cloud Resources</h4>
+          <ul class="footer-links">
+            <li><a href="error.html">404 Error Page</a></li>
+            <li><a href="about.html#tech-stack">Technology Stack</a></li>
+            <li><a href="services.html#architecture-note">Serverless Architecture</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> CloudStatic S3 Project. Academic Demonstration.</span>
+        <span>Hosted on Amazon S3 &bull; Developed with Python &amp; Flask</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

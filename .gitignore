@@ -1,0 +1,16 @@
+# Python virtual environment & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime data & secrets
+backend/submissions.json
+.env
+*.pem
+*.key
+
+# OS / Editor temporary files
+.DS_Store
+Thumbs.db
+.vscode/

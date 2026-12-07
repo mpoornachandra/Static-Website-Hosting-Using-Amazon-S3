@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Static Website Hosting Using Amazon S3 — Modern HTML5, CSS3, Python Flask, and AWS S3 cloud deployment college project." />
+  <title>Home | CloudStatic S3 — Static Website Hosting</title>
+  <link rel="icon" type="image/svg+xml" href="images/cloud-badge.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/cloud-badge.svg" alt="CloudStatic S3 Logo" class="brand-logo" />
+        <span>CloudStatic</span>
+        <span class="brand-tag">AWS S3</span>
+      </a>
+
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        &#9776;
+      </button>
+
+      <nav aria-label="Main Navigation">
+        <ul id="navMenu" class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="animate-fade-up">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>College Cloud Computing Project &bull; Amazon S3</span>
+          </div>
+          <h1>
+            Static Website Hosting Using <span>Amazon S3</span>
+          </h1>
+          <p class="hero-welcome">
+            Welcome to <strong>CloudStatic S3</strong> — a complete, production-inspired demonstration of building a responsive web application with HTML5, CSS3, and Python Flask, then deploying the static frontend publicly on Amazon Simple Storage Service (S3).
+          </p>
+          <p class="hero-intro">
+            Designed without heavy frontend frameworks, this project showcases fast page loads, serverless cloud durability, bucket policy security, and clean separation between static cloud hosting and local Python backend development.
+          </p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary">Explore Cloud Features</a>
+            <a href="about.html" class="btn btn-secondary">Read Project Overview</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <span class="metric-value">11 Nines</span>
+              <span class="metric-label">99.999999999% S3 Durability</span>
+            </div>
+            <div>
+              <span class="metric-value">0 Servers</span>
+              <span class="metric-label">No EC2 / VM Patching</span>
+            </div>
+            <div>
+              <span class="metric-value">5 Pages</span>
+              <span class="metric-label">Responsive HTML5 + 404</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-fade-up animate-delay-1 animate-float">
+          <img
+            src="images/hero-architecture.svg"
+            alt="Diagram showing local HTML5, CSS3, Python Flask development deploying to Amazon S3 public bucket for global users"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Introduction & Features Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header animate-fade-up">
+          <span class="section-kicker">Core Capabilities</span>
+          <h2>Why Host Static Websites on Amazon S3?</h2>
+          <p>
+            Amazon S3 eliminates web-server provisioning and scales automatically to handle traffic spikes while keeping costs minimal.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card animate-fade-up">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3>High Performance &amp; Low Latency</h3>
+            <p>
+              Pre-built HTML5, CSS3, and JavaScript assets are served directly from AWS storage without server-side template rendering delays.
+            </p>
+          </article>
+
+          <article class="card animate-fade-up animate-delay-1">
+            <div class="card-icon accent" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Granular Bucket Policy Security</h3>
+            <p>
+              Public access is strictly limited to read-only <code>s3:GetObject</code> permissions while write/delete actions remain locked to IAM administrators.
+            </p>
+          </article>
+
+          <article class="card animate-fade-up animate-delay-2">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+            <h3>Local Python Flask Integration</h3>
+            <p>
+              Developed and tested locally with a Python Flask server providing clean page routing, contact form validation, and structured error handling.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture Workflow Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Deployment Lifecycle</span>
+          <h2>From Local Code to Public S3 Endpoint</h2>
+          <p>
+            A clear four-stage engineering workflow used to build, verify, and publish this project on AWS.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Build Frontend</h3>
+            <p>Craft semantic HTML5 pages, responsive CSS3 layouts, and vanilla JS validation in <code>frontend/</code>.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Test with Flask</h3>
+            <p>Run <code>backend/app.py</code> locally to verify routes, mobile views, 404 responses, and form validation.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h3>Configure S3 Bucket</h3>
+            <p>Enable Static Website Hosting, set <code>index.html</code> &amp; <code>error.html</code>, and apply a read-only Bucket Policy.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">4</span>
+            <h3>Publish &amp; Verify</h3>
+            <p>Upload only the <code>frontend/</code> files to S3 and verify the live public S3 website endpoint URL.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Explore or Test the Contact Form?</h2>
+            <p>
+              Check out the project architecture on the About page or submit a validated message through our Contact page.
+            </p>
+          </div>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            <a href="error.html" class="btn btn-secondary">Preview 404 Page</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">CloudStatic S3</a>
+          <p class="footer-desc">
+            College Project: Static Website Hosting Using Amazon S3. Built with HTML5, CSS3, JavaScript, and Python Flask.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cloud Resources</h4>
+          <ul class="footer-links">
+            <li><a href="error.html">404 Error Page</a></li>
+            <li><a href="about.html#tech-stack">Technology Stack</a></li>
+            <li><a href="services.html#architecture-note">Serverless Architecture</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> CloudStatic S3 Project. Academic Demonstration.</span>
+        <span>Hosted on Amazon S3 &bull; Developed with Python &amp; Flask</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

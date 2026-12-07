@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cloud services and capabilities demonstrated in the Static Website Hosting Using Amazon S3 project." />
+  <title>Services | CloudStatic S3</title>
+  <link rel="icon" type="image/svg+xml" href="images/cloud-badge.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/cloud-badge.svg" alt="CloudStatic S3 Logo" class="brand-logo" />
+        <span>CloudStatic</span>
+        <span class="brand-tag">AWS S3</span>
+      </a>
+
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        &#9776;
+      </button>
+
+      <nav aria-label="Main Navigation">
+        <ul id="navMenu" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Services</span>
+        </div>
+        <h1>Cloud Services &amp; Features</h1>
+        <p>
+          Explore the core static web hosting, security, local backend testing, and production scaling capabilities built into this architecture.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">What We Provide</span>
+          <h2>End-to-End Static Cloud Architecture</h2>
+          <p>Hover over any card to inspect the engineering details behind each component.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+              </svg>
+            </div>
+            <h3>Amazon S3 Static Hosting</h3>
+            <p>
+              Direct delivery of HTML, CSS, JavaScript, and SVG assets from an S3 bucket with zero server provisioning.
+            </p>
+            <ul class="card-list">
+              <li>Configured <code>index.html</code> entry point</li>
+              <li>Custom <code>error.html</code> 404 fallback</li>
+              <li>Pay-only-for-storage &amp; transfer pricing</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon accent" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+            <h3>Bucket Policy &amp; IAM Control</h3>
+            <p>
+              Least-privilege security setup separating public anonymous read access from private administrative control.
+            </p>
+            <ul class="card-list">
+              <li><code>s3:GetObject</code> only for public visitors</li>
+              <li>IAM users &amp; MFA for bucket uploads</li>
+              <li>Zero AWS credentials in frontend code</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Responsive HTML5 &amp; CSS3 UI</h3>
+            <p>
+              Handcrafted multi-page interface using CSS Grid, Flexbox, smooth animations, and accessible contrast.
+            </p>
+            <ul class="card-list">
+              <li>No third-party frontend frameworks</li>
+              <li>Mobile hamburger menu &amp; fluid grids</li>
+              <li>Consistent header &amp; footer navigation</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon accent" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 17l6-6-6-6"/>
+                <path d="M12 19h8"/>
+              </svg>
+            </div>
+            <h3>Local Python Flask Server</h3>
+            <p>
+              Rapid local development server that mirrors S3 routing while adding dynamic server-side validation.
+            </p>
+            <ul class="card-list">
+              <li>Clean routes for all 5 website pages</li>
+              <li>JSON API &amp; HTML form POST support</li>
+              <li>Automated HTTP 404 error handler</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <h3>Dual-Layer Form Validation</h3>
+            <p>
+              Combines instant JavaScript validation in the browser with strict Python validation on the Flask backend.
+            </p>
+            <ul class="card-list">
+              <li>Name, Email, Subject &amp; Message checks</li>
+              <li>Inline field-level error feedback</li>
+              <li>Clear static-mode fallback notice on S3</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon accent" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3>CloudFront &amp; Serverless Ready</h3>
+            <p>
+              Easily extensible with Amazon CloudFront for global HTTPS caching and AWS Lambda for production APIs.
+            </p>
+            <ul class="card-list">
+              <li>HTTPS custom domain via Route 53 + ACM</li>
+              <li>API Gateway + Lambda for Flask logic</li>
+              <li>DynamoDB or SES for contact storage</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture-note" class="section section-alt">
+      <div class="container">
+        <div class="info-panel">
+          <h2>Production Note: Hosting Backend Logic Separately from S3</h2>
+          <p>
+            Because Amazon S3 is an object storage service—not an application server—it cannot execute Python or Flask code. In this project, <code>frontend/</code> is uploaded to S3 while <code>backend/app.py</code> runs locally for demonstration.
+          </p>
+          <p>
+            If server-side contact processing is needed in production alongside the S3-hosted frontend, the recommended AWS pattern is to deploy the Python backend separately using <strong>Amazon API Gateway + AWS Lambda</strong> (serverless), <strong>AWS Elastic Beanstalk</strong>, or <strong>Amazon EC2</strong>, and point the frontend's <code>fetch()</code> URL to that API endpoint with CORS enabled.
+          </p>
+          <div style="margin-top: 1.5rem;">
+            <a href="contact.html" class="btn btn-primary">Try the Contact Form</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">CloudStatic S3</a>
+          <p class="footer-desc">
+            College Project: Static Website Hosting Using Amazon S3. Built with HTML5, CSS3, JavaScript, and Python Flask.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cloud Resources</h4>
+          <ul class="footer-links">
+            <li><a href="error.html">404 Error Page</a></li>
+            <li><a href="about.html#tech-stack">Technology Stack</a></li>
+            <li><a href="services.html#architecture-note">Serverless Architecture</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> CloudStatic S3 Project. Academic Demonstration.</span>
+        <span>Hosted on Amazon S3 &bull; Developed with Python &amp; Flask</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
